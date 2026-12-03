@@ -31,17 +31,6 @@ export const blogPosts = [
       </section>
     </blockquote>
   </div>
-
-  <p class="mt-4">Notice how the water beads up and slides off effortlessly after treatment!</p>
-
-  <!-- High-Converting Booking Banner -->
-  <div class="mt-8 p-6 bg-neutral-900 border border-neutral-800 rounded-xl text-center">
-    <h4 class="text-lg font-bold text-white mb-2">Ready to give your car this showroom gloss?</h4>
-    <p class="text-sm text-neutral-400 mb-4">Book a premium detailing or ceramic coating session at our Mayfield Park or Alveda studios.</p>
-    <a href="https://wa.me/27748352488" target="_blank" class="inline-block bg-red-600 hover:bg-red-700 text-white font-bold px-6 py-2.5 rounded-full text-xs uppercase tracking-wider transition-colors">
-      Book via WhatsApp
-    </a>
-  </div>
     `
   
   },
