@@ -60,7 +60,7 @@ export default function Hero() {
             <div className="p-2 bg-neutral-900 rounded-lg text-red-500"><MapPin size={20} /></div>
             <div>
               <h4 className="font-bold text-white uppercase text-sm">Johannesburg</h4>
-              <p className="text-neutral-400 text-xs">Mayfield Park & Alveda Park</p>
+              <p className="text-neutral-400 text-xs"> Alveda Park</p>
             </div>
           </div>
           <div className="flex gap-4 items-start">

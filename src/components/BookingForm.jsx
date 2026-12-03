@@ -8,7 +8,7 @@ export default function BookingForm({ setModalType }) {
     carDetails: '',
     service: 'Standard Detail - R250',
     addons: [],
-    location: '19 Alabaster ave, Mayfield Park (Location 1)',
+    location: '121 sycamore st, Alveda park (Location 1)',
     address: '', 
     date: '',
     time: '',
@@ -223,9 +223,7 @@ export default function BookingForm({ setModalType }) {
               name="location" value={formData.location} onChange={handleChange}
               className="w-full bg-neutral-950 border border-neutral-800 focus:border-red-600 text-white px-4 py-3.5 rounded-xl transition-colors duration-200"
             >
-              <option value="19 Alabaster ave, Mayfield Park (Location 1)">
-                19 Alabaster ave, Mayfield Park (Location 1)
-              </option>
+            
               <option value="Alveda Park (Location 2)">
                 121 Sycamore st, Alveda Park (Location 2)
               </option>
